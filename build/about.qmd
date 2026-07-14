@@ -1,0 +1,27 @@
+---
+title: "Sobre"
+---
+## Formação acadêmica
+
+- Mestranda em Engenharia Civil pela Universidade Federal da Bahia — UFBA.
+- Graduada em Engenharia de Agrimensura e Cartográfica pela Universidade Federal da Bahia.
+- Especialista em Geotecnologias.
+- Especialista em Educação Profissional e Tecnológica.
+
+## Atuação profissional
+
+Sou professora do Ensino Básico, Técnico e Tecnológico no Instituto Federal de Educação, Ciência e Tecnologia Baiano — Campus Senhor do Bonfim.
+
+Atuo principalmente nas áreas de:
+
+- Agrimensura;
+- Topografia;
+- Geodésia;
+- Posicionamento por satélites;
+- Geoprocessamento;
+- Sistemas de Informações Geográficas;
+- Cadastro e informações territoriais.
+
+## Pesquisa
+
+Minha pesquisa de mestrado aborda os efeitos da implantação da Regularização Fundiária Urbana em núcleos urbanos informais, utilizando indicadores territoriais e técnicas de análise geoespacial.

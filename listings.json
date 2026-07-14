@@ -1,0 +1,16 @@
+[
+  {
+    "listing": "/lista_disciplina.html",
+    "items": [
+      "/Notebooks/Aula_04_Teste_de_Hipotese.html",
+      "/Notebooks/Aula_07_Anova.html",
+      "/Notebooks/Aula_09_Planejamento_de_Experimentos.html",
+      "/Notebooks/Aula_01_Amostragem.html",
+      "/Notebooks/Aula_02_Distrubuicao_Probabilidade.html",
+      "/Notebooks/Aula_03_Estimatição_de_Parametros.html",
+      "/Notebooks/Aula_05-Teste_Normalidade_Homocedasticidade.html",
+      "/Notebooks/Aula_06_Regressao_Linear_e_Correlacao.html",
+      "/Notebooks/Aula_08_Conceitos_e_principios_gerais_de_experimentacao.html"
+    ]
+  }
+]

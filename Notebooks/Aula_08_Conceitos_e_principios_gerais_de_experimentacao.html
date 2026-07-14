@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="dcterms.date" content="2026-06-01">
+<meta name="description" content="oitava aula">
+
+<title>Aula 8 - Conceitos e Princípios Gerais de Experimentação – Projeto PPEC</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-a0f9fd0d421825b736dc1bbcbcba2219.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Projeto PPEC</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Início</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../lista_disciplina.html"> 
+<span class="menu-text">PPEC0039</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../about.html"> 
+<span class="menu-text">Sobre</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#o-que-é-experimentação" id="toc-o-que-é-experimentação" class="nav-link active" data-scroll-target="#o-que-é-experimentação">1. O que é experimentação?</a></li>
+  <li><a href="#elementos-que-formam-um-experimento" id="toc-elementos-que-formam-um-experimento" class="nav-link" data-scroll-target="#elementos-que-formam-um-experimento">2. Elementos que formam um experimento</a></li>
+  <li><a href="#os-três-princípios-básicos-da-experimentação" id="toc-os-três-princípios-básicos-da-experimentação" class="nav-link" data-scroll-target="#os-três-princípios-básicos-da-experimentação">3. Os três princípios básicos da experimentação</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Aula 8 - Conceitos e Princípios Gerais de Experimentação</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">PPEC0039</div>
+    <div class="quarto-category">Estatística</div>
+    <div class="quarto-category">Ensino</div>
+  </div>
+  </div>
+
+<div>
+  <div class="description">
+    oitava aula
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">June 1, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><a href="https://colab.research.google.com/github/taianeajesus/PPEC0039/blob/main/Conceitos_e_princ%C3%ADpios_gerais_de_experimenta%C3%A7%C3%A3o.ipynb" target="_parent"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a></p>
+<p>#Conceitos e princípios gerais de experimentação</p>
+<section id="o-que-é-experimentação" class="level2">
+<h2 class="anchored" data-anchor-id="o-que-é-experimentação">1. O que é experimentação?</h2>
+<p>A experimentação pode ser entendida como uma forma planejada e organizada de investigar um problema. Em vez de apenas observar um fenômeno e tirar conclusões imediatas, o pesquisador define previamente como os dados serão obtidos, quais condições serão comparadas e de que maneira os resultados serão analisados.</p>
+<p>Por isso, o processo de experimentação não inicia no momento da coleta de dados. Ele começa antes, com a definição clara do que que pretende descobrir. O pesquisador identifica os fatores que serão estudados, os tratamentos que serão comparados, as unidades experimentais nas quais esses tratamentos serão aplicados e a variável resposta que será medida para verificar os possíveis efeitos.</p>
+<p>Também é necessário considerar que as unidades experimentais podem apresentar diferenças naturais entre si. Mesmo quando recebem o mesmo tratamento, elas podem apresentar resultados diferentes devido às suas características próprias ou a condições que não foram totalmente controladas. Para lidar com essa variabilidade, são utilizadas estratégias como a casualização e a repetição, que ajudam a tornar as comparações mais confiáveis.</p>
+<p>Em um experimento clássico, o pesquisador modifica deliberadamente uma ou mais condições e observa os efeitos produzidos sobre a variável resposta. Quanto maior for o controle sobre os demais fatores que podem interferir no resultado, maior será a a possibilidade de atribuir as variações observadas ao fator que está sendo estudado.</p>
+<p>Entretanto, nem sempre é possível controlar todas as condições envolvidas. Nesses casos, o planejamento experimental e as técnicas estatísticas ajudam a separar, na medida do possível, o efeito de interesse das variações externas ou aleatórias. Assim, a experimentação não se resume à aplicação de tratamentos, mas envolve todo o planejamento necessário para produzir resultados válidos e interpretá-los de forma adequada.</p>
+</section>
+<section id="elementos-que-formam-um-experimento" class="level2">
+<h2 class="anchored" data-anchor-id="elementos-que-formam-um-experimento">2. Elementos que formam um experimento</h2>
+<section id="tratamento" class="level3">
+<h3 class="anchored" data-anchor-id="tratamento">2.1 Tratamento</h3>
+<p>O tratamento é a condição que será aplicada ou comparada durante o experimento. Ele representa aquilo que o pesquisador deseja avaliar.</p>
+<p>Os tratamentos podem ser quantitativos, quando seus níveis podem ser colocados em uma escala numérica, como diferentes doses, temperaturas ou tempos. Também podem ser qualitativos, quando representam categorias, como marcas, métodos ou variedades.</p>
+</section>
+<section id="fator-e-níveis" class="level3">
+<h3 class="anchored" data-anchor-id="fator-e-níveis">2.2 Fator e níveis</h3>
+<p>O fator é a variável que está sendo estudada. Os níveis são as formas ou valores que esse fator pode assumir.</p>
+</section>
+<section id="unidade-experimental" class="level3">
+<h3 class="anchored" data-anchor-id="unidade-experimental">2.3 Unidade experimental</h3>
+<p>A unidade experimental é o local, objeto ou indivíduo que recebe o tratamento de forma independente.</p>
+<p>Essa parte exige atenção porque a unidade experimental não é necessariamente cada medição realizada. Posso medir várias vezes a mesma peça, mas isso não significa que possuo várias unidades experimentais. As medições pertencem à mesma unidade.</p>
+</section>
+<section id="variável-resposta" class="level3">
+<h3 class="anchored" data-anchor-id="variável-resposta">2.4 Variável resposta</h3>
+<p>A variável resposta é aquilo que será medido para verificar se houve efeito dos tratamentos aplicados.</p>
+<p>Ela pode ser discreta, quando representa uma contagem, ou contínua, quando pode assumir valores dentro de um intervalo, como peso, área, temperatura ou comprimento.</p>
+</section>
+<section id="erro-experimental" class="level3">
+<h3 class="anchored" data-anchor-id="erro-experimental">2.5 Erro experimental</h3>
+<p>O erro experimental é a variação natural e ao acaso que aparece entre unidades submetidas ao mesmo tratamento.</p>
+<p>Esse erro não significa necessariamente que alguém executou o experimento de maneira errada. Ele representa diferenças naturais ou fatores que não puderam ser totalmente controlados, como pequenas variações do ambiente, do material ou do processo de medição.</p>
+<p>Por isso, o planejamento precisa permitir que essa variabilidade seja estimada e considerada na análise.</p>
+</section>
+</section>
+<section id="os-três-princípios-básicos-da-experimentação" class="level2">
+<h2 class="anchored" data-anchor-id="os-três-princípios-básicos-da-experimentação">3. Os três princípios básicos da experimentação</h2>
+<section id="casualização" class="level3">
+<h3 class="anchored" data-anchor-id="casualização">3.1 Casualização</h3>
+<p>A casualização consiste em sortear a distribuição dos tratamentos entre as unidades experimentais, em vez de escolher manualmente onde cada tratamento será aplicado.</p>
+<p>Esse princípio reduz o risco de o pesquisador favorecer, mesmo sem intenção, determinada condição. Além disso, ajuda a distribuir de forma mais equilibrada entre os tratamentos as características das unidades que não puderam ser controladas.</p>
+<p>Por exemplo, se as parcelas localizadas em uma parte do terreno forem mais férteis, concentrar um único tratamento nessa área poderia influenciar o resultado. Com o sorteio, diminui-se a possibilidade de associar essa diferença do terreno ao efeito do tratamento.</p>
+</section>
+<section id="repetição" class="level3">
+<h3 class="anchored" data-anchor-id="repetição">3.2 Repetição</h3>
+<p>A repetição acontece quando o mesmo tratamento é aplicado a diferentes unidades experimentais independentes.</p>
+<p>Sua principal função é mostrar que unidades submetidas ao mesmo tratamento podem apresentar resultados diferentes devido à variabilidade natural. Ao repetir os tratamentos, o pesquisador consegue estimar essa variação e verificar se as diferenças encontradas entre os tratamentos são maiores do que as diferenças que normalmente ocorrem entre unidades semelhantes.</p>
+<p>Por exemplo, aplicar um tratamento em apenas uma parcela não permite saber se o resultado foi causado pelo tratamento ou por alguma característica específica daquela parcela. Quando o mesmo tratamento é aplicado em várias parcelas, a comparação se torna mais confiável.</p>
+</section>
+<section id="controle-local" class="level3">
+<h3 class="anchored" data-anchor-id="controle-local">3.3 Controle local</h3>
+<p>O controle local, também chamado de bloqueamento, é utilizado quando o pesquisador conhece uma característica que pode influenciar os resultados.</p>
+<p>Nesse caso, as unidades experimentais são organizadas em grupos, chamados blocos, de forma que as unidades dentro de cada bloco sejam semelhantes em relação a essa característica. Depois, os tratamentos são distribuídos e comparados dentro de cada bloco.</p>
+<p>Por exemplo, se uma área experimental apresenta diferença de relevo, podem ser formados blocos com parcelas localizadas em condições semelhantes. Dessa forma, a influência do relevo é considerada separadamente e interfere menos na comparação entre os tratamentos.</p>
+<p>Portanto, o controle local não elimina as diferenças entre as unidades. Ele ajuda a identificar e separar uma fonte conhecida de variação, tornando mais clara a avaliação do efeito dos tratamentos.</p>
+<p>Em resumo, a casualização reduz o risco de viés na distribuição dos tratamentos, a repetição permite estimar a variabilidade dos resultados e o controle local ajuda a considerar diferenças conhecidas entre as unidades experimentais.</p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

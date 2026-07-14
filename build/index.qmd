@@ -1,0 +1,24 @@
+---
+title: "Taiane de Jesus"
+description: "Engenheira Agrimensora e Cartógrafa, mestranda em Engenharia Civil com foco em Informações Espaciais."
+about:
+  template: trestles
+  links:
+    - icon: linkedin    
+      text: LinkedIn
+      url: https://www.linkedin.com/in/taiane-ara%C3%BAjo-de-jesus-34879060/
+    - icon: github
+      text: Github          
+      url: https://github.com/taianeajesus            
+image: foto_taiane.jpg
+---
+
+## Apresentação
+
+Sou professora do Instituto Federal de Educação, Ciência e Tecnologia Baiano — Campus Senhor do Bonfim e mestranda no Programa de Pós-Graduação em Engenharia Civil da Universidade Federal da Bahia.
+
+Sou graduada em Engenharia de Agrimensura e Cartográfica pela Universidade Federal da Bahia e atuo nas áreas de Agrimensura, Geoprocessamento, Sistemas de Informações Geográficas e Informações Territoriais.
+
+Atualmente, desenvolvo pesquisa relacionada à Regularização Fundiária Urbana, com ênfase na aplicação de técnicas de análise geoespacial para avaliação das transformações territoriais em núcleos urbanos informais.
+
+Este website apresenta atividades desenvolvidas na disciplina PPEC0039 — Estatística e Planejamento de Experimentos.
